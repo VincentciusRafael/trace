@@ -1,0 +1,11 @@
+﻿inventory_id,product_id,product_name,category,stock_quantity,unit_cost_idr,reorder_level,warehouse
+INV-3001,PRD-001,Laptop 14 inch,Elektronik,24,8500000,5,Gudang Surabaya
+INV-3002,PRD-002,Mouse Wireless,Aksesori,120,175000,20,Gudang Jakarta
+INV-3003,PRD-003,Keyboard Mechanical,Aksesori,48,625000,10,Gudang Bandung
+INV-3004,PRD-004,Monitor 24 inch,Elektronik,32,2100000,8,Gudang Surabaya
+INV-3005,PRD-005,USB-C Hub,Aksesori,75,325000,15,Gudang Yogyakarta
+INV-3006,PRD-006,Webcam HD,Aksesori,41,480000,10,Gudang Malang
+INV-3007,PRD-007,SSD 1TB,Komponen,56,1250000,12,Gudang Jakarta
+INV-3008,PRD-008,Headset,Aksesori,63,390000,12,Gudang Bandung
+INV-3009,PRD-009,Router WiFi,Jaringan,29,720000,6,Gudang Surabaya
+INV-3010,PRD-010,Printer Ink Tank,Elektronik,18,2650000,4,Gudang Semarang

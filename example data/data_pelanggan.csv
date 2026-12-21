@@ -1,0 +1,11 @@
+﻿customer_id,customer_name,email,city,registered_date,status
+CUST-1001,Andi Pratama,andi.pratama@example.com,Surabaya,2026-01-12,Aktif
+CUST-1002,Siti Rahmawati,siti.rahmawati@example.com,Jakarta,2026-01-15,Aktif
+CUST-1003,Budi Santoso,budi.santoso@example.com,Bandung,2026-01-18,Aktif
+CUST-1004,Dewi Lestari,dewi.lestari@example.com,Yogyakarta,2026-01-22,Aktif
+CUST-1005,Rizky Maulana,rizky.maulana@example.com,Malang,2026-02-03,Aktif
+CUST-1006,Nadia Putri,nadia.putri@example.com,Semarang,2026-02-09,Aktif
+CUST-1007,Fajar Hidayat,fajar.hidayat@example.com,Denpasar,2026-02-14,Aktif
+CUST-1008,Maya Anggraini,maya.anggraini@example.com,Surakarta,2026-02-20,Aktif
+CUST-1009,Dimas Saputra,dimas.saputra@example.com,Makassar,2026-03-02,Aktif
+CUST-1010,Intan Permata,intan.permata@example.com,Medan,2026-03-08,Aktif

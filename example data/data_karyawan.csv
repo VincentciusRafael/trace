@@ -1,0 +1,11 @@
+﻿employee_id,employee_name,department,job_title,hire_date,monthly_salary_idr,work_location
+EMP-5001,Agus Setiawan,Operasional,Supervisor,2022-01-10,8500000,Surabaya
+EMP-5002,Rina Wulandari,Keuangan,Staf Keuangan,2023-03-15,6200000,Jakarta
+EMP-5003,Bayu Kurniawan,Teknologi Informasi,Software Engineer,2021-07-01,9500000,Bandung
+EMP-5004,Lia Oktaviani,Pemasaran,Marketing Specialist,2022-09-12,7000000,Yogyakarta
+EMP-5005,Yoga Firmansyah,Gudang,Koordinator Gudang,2020-11-20,6800000,Malang
+EMP-5006,Citra Maharani,Layanan Pelanggan,Customer Support,2024-02-05,5600000,Semarang
+EMP-5007,Hendra Wijaya,Penjualan,Sales Executive,2023-06-19,6500000,Denpasar
+EMP-5008,Putri Amelia,Sumber Daya Manusia,HR Specialist,2021-04-26,7200000,Surakarta
+EMP-5009,Arif Nugroho,Teknologi Informasi,Data Analyst,2022-12-01,8800000,Makassar
+EMP-5010,Nisa Safitri,Administrasi,Admin Officer,2024-05-13,5400000,Medan

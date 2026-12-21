@@ -1,0 +1,51 @@
+.callout {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.info {
+  border-color: color-mix(in srgb, currentColor 30%, transparent);
+  background: var(--color-info-soft);
+}
+
+.warning {
+  border-color: color-mix(in srgb, currentColor 30%, transparent);
+  background: var(--color-warning-soft);
+}
+
+.danger {
+  border-color: color-mix(in srgb, currentColor 30%, transparent);
+  background: var(--color-danger-soft);
+}
+
+.success {
+  border-color: color-mix(in srgb, currentColor 30%, transparent);
+  background: var(--color-success-soft);
+}
+
+.title {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.body {
+  color: var(--color-text-muted);
+  font-size: 13px;
+}
+
+.body p {
+  margin: 0;
+}
+
+.body p + p {
+  margin-top: 6px;
+}
+
+.body code {
+  background: var(--color-surface-strong);
+}

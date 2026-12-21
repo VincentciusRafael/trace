@@ -1,0 +1,106 @@
+:root {
+  --chart-1: #f5b042;
+  --chart-2: #7db8ff;
+  --chart-3: #4ade9e;
+  --chart-4: #f4777d;
+  --chart-5: #b49cf5;
+
+  color-scheme: dark;
+
+  /* Typography */
+  --font-sans:
+    'Manrope', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono:
+    'IBM Plex Mono', ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Roboto Mono', Menlo,
+    monospace;
+
+  /* Surfaces */
+  --color-bg: #0b1219;
+  --color-surface: #111b25;
+  --color-surface-subtle: #14202c;
+  --color-surface-strong: #1a2836;
+  --color-border: #1f2f40;
+  --color-border-strong: #31465c;
+
+  /* Text */
+  --color-text: #e8eef4;
+  --color-text-muted: #a3b2c2;
+  --color-text-subtle: #8395a8;
+
+  /* Brand */
+  --color-accent: #f5b042;
+  --color-accent-hover: #ffc466;
+  --color-accent-soft: #2b2418;
+
+  /* Semantic */
+  --color-success: #4ade9e;
+  --color-success-soft: #10291f;
+  --color-success-hover: #6ee7b4;
+  --color-warning: #f5c451;
+  --color-warning-soft: #2a2414;
+  --color-danger: #f4777d;
+  --color-danger-soft: #2d1a20;
+  --color-danger-hover: #3a2027;
+  --color-info: #7db8ff;
+  --color-info-soft: #14253b;
+
+  /* Shape */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 30%);
+  --shadow-md: 0 12px 32px rgb(0 0 0 / 38%);
+
+  /* Focus */
+  --ring: 0 0 0 3px rgb(125 184 255 / 55%);
+  --color-on-accent: #1b1204;
+  --color-scrim: rgb(4 9 14 / 72%);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --chart-1: #b45309;
+  --chart-2: #2563a8;
+  --chart-3: #0f7a4d;
+  --chart-4: #c23b45;
+  --chart-5: #7c5cd6;
+
+  /* Surfaces */
+  --color-bg: #f4f6f8;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f1f4f7;
+  --color-surface-strong: #e5ebf1;
+  --color-border: #d7e0e8;
+  --color-border-strong: #b6c4d2;
+
+  /* Text */
+  --color-text: #15202a;
+  --color-text-muted: #4b5f70;
+  --color-text-subtle: #5d7183;
+
+  /* Brand */
+  --color-accent: #b45309;
+  --color-accent-hover: #92400e;
+  --color-accent-soft: #fdf0d5;
+
+  /* Semantic */
+  --color-success: #0f7a4d;
+  --color-success-soft: #e2f6ec;
+  --color-success-hover: #0b6540;
+  --color-warning: #8a6100;
+  --color-warning-soft: #fdf3d7;
+  --color-danger: #b4232c;
+  --color-danger-soft: #fde8ea;
+  --color-danger-hover: #f9d3d6;
+  --color-info: #1f5fae;
+  --color-info-soft: #e3eefc;
+
+  --shadow-sm: 0 1px 2px rgb(16 28 40 / 8%);
+  --shadow-md: 0 12px 32px rgb(16 28 40 / 14%);
+
+  --ring: 0 0 0 3px rgb(31 95 174 / 30%);
+  --color-on-accent: #ffffff;
+  --color-scrim: rgb(15 23 32 / 45%);
+}

@@ -1,0 +1,37 @@
+transaction_id,transaction_date,customer_name,product,quantity,unit_price,payment_method,store_city
+TRX-1001,2026-11-01,Alya Putri,Wireless Mouse,2.0,125000,QRIS,Surabaya
+TRX-1002,2026-11-01,Bima Saputra,Mechanical Keyboard,1.0,450000,Debit Card,Sidoarjo
+TRX-1003,2026-11-02,Citra Lestari,USB-C Hub,3.0,175000,Cash,Gresik
+TRX-1004,2026-11-02,Dimas Pratama,Laptop Stand,1.0,210000,QRIS,Surabaya
+TRX-1005,2026-11-03,Eka Wulandari,Webcam HD,2.0,320000,Credit Card,Malang
+TRX-1006,2026-11-03,Farhan Akbar,Bluetooth Speaker,1.0,285000,Cash,Surabaya
+TRX-1007,2026-11-04,Gita Maharani,Wireless Mouse,1.0,125000,QRIS,Sidoarjo
+TRX-1008,2026-11-04,Hendra Wijaya,Monitor 24 inch,1.0,1850000,Debit Card,Gresik
+TRX-1009,2026-11-05,Intan Permata,Laptop Stand,2.0,210000,QRIS,Surabaya
+TRX-1010,2026-11-05,Joko Santoso,Mechanical Keyboard,1.0,450000,Cash,Malang
+TRX-1011,2026-11-06,  Kevin Maulana  ,USB-C Hub,2.0,175000,QRIS,Surabaya
+TRX-1012,2026-11-06,Laila Nuraini,Webcam HD,1.0,320000,Debit Card,Sidoarjo
+TRX-1013,2026-11-07,Mira Anggraini,Bluetooth Speaker,2.0,285000,Cash,Gresik
+TRX-1014,2026-11-07,Nanda Firmansyah,Wireless Mouse,3.0,125000,QRIS,Surabaya
+TRX-1015,2026-11-08,Oki Setiawan,Monitor 24 inch,1.0,1850000,Credit Card,Malang
+TRX-1016,2026-11-08,Putri Amelia,Laptop Stand,1.0,210000,Cash,Sidoarjo
+TRX-1017,2026-11-09,Qori Rahma,USB-C Hub,4.0,175000,QRIS,Gresik
+TRX-1018,2026-11-09,Rizky Hidayat,Mechanical Keyboard,2.0,450000,Debit Card,Surabaya
+TRX-1019,2026-11-10,Salsa Nabila,Webcam HD,1.0,320000,Cash,Malang
+TRX-1020,2026-11-10,Taufik Ismail,Bluetooth Speaker,1.0,285000,QRIS,Sidoarjo
+TRX-1021,2026-11-11,Umair Hakim,Wireless Mouse,2.0,125000,Debit Card,Surabaya
+TRX-1022,2026-11-11,Vina Oktavia,Laptop Stand,1.0,210000,Cash,Gresik
+TRX-1023,2026-11-12,Wahyu Kurniawan,USB-C Hub,2.0,175000,QRIS,Malang
+TRX-1024,2026-11-12,Xenia Maharani,Monitor 24 inch,1.0,1850000,Credit Card,Surabaya
+TRX-1025,2026-11-13,Yusuf Ramadhan,Mechanical Keyboard,1.0,450000,QRIS,Sidoarjo
+TRX-1026,2026-11-13,Zahra Fitri,Webcam HD,2.0,320000,Cash,Gresik
+TRX-1027,2026-11-14,Andi Prakoso,Wireless Mouse,1.0,125000,QRIS,Surabaya
+TRX-1028,2026-11-14,Bella Safitri,Bluetooth Speaker,2.0,285000,Debit Card,Malang
+TRX-1029,2026-11-15,Candra Yusuf,Laptop Stand,1.0,210000,Cash,Sidoarjo
+TRX-1030,2026-11-15,Dewi Kartika,USB-C Hub,3.0,175000,QRIS,Gresik
+TRX-1008,2026-11-04,Hendra Wijaya,Monitor 24 inch,1.0,1850000,Debit Card,Gresik
+TRX-1032,2026-11-16,,Webcam HD,1.0,320000,QRIS,Surabaya
+TRX-1033,2026-11-16,Fajar Nugroho,  Wireless Mouse  ,2.0,125000,Cash,  Malang 
+TRX-1034,17/11/2026,Grace Natalia,Mechanical Keyboard,1.0,450000,Debit Card,Sidoarjo
+TRX-1035,2026-11-18,Hani Puspita,USB-C Hub,,175000,QRIS,Gresik
+TRX-1036,,Irfan Setiawan,Bluetooth Speaker,1.0,285000,Cash,Surabaya
